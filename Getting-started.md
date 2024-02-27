@@ -5,6 +5,7 @@ To get started with Voxeloc, open Matlab and in the "Command Window", enter the 
 * Navigate to the directory you wish to download Voxeloc to:
 ```Matlab
 cd /My/Working/Directory
+% Replace "/My/Working/Directory" with the path to your preferred folder
 ```
 <hr>
 
