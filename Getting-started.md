@@ -13,6 +13,8 @@ _Note: git must be installed on your computer for this system command to work._
 !git clone https://github.com/HumanNeuronLab/voxeloc.git
 ```
 <br />
+***
+---
 <hr>
 
 * Enter this command to navigate into the Voxeloc folder
