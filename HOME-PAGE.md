@@ -1,5 +1,5 @@
-## Welcome to the VOX·E·LOC wiki!
-
+## <div align="center">Welcome to the VOX·E·LOC wiki</div>
+<br />
 Here you will find tutorials to learn how to use Voxeloc's GUI in Matlab.
 
 Click the links below for tutorials:
