@@ -1,6 +1,5 @@
 ## <img alt="Voxeloc LOGO" src="https://raw.githubusercontent.com/HumanNeuronLab/voxeloc/main/assets/voxeloc_logoBG.png">
 
-### <div align="center">Welcome to the VOX·E·LOC wiki</div>
 <br />
 Click the links below for tutorials on how to use Voxeloc's GUI in Matlab:
 <br /><br />
