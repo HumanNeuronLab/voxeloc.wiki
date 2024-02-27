@@ -9,13 +9,14 @@ cd /My/Working/Directory
 
 
 
+
 * Download Voxeloc using this command
 
 _Note: git must be installed on your computer for this system command to work._
 ```Matlab
 !git clone https://github.com/HumanNeuronLab/voxeloc.git
 ```
-
+<br>
 
 
 * Enter this command to navigate into the Voxeloc folder
