@@ -1,8 +1,9 @@
-## <div align="center">Welcome to the VOX·E·LOC wiki</div>
-<br />
-Here you will find tutorials to learn how to use Voxeloc's GUI in Matlab.
+## <img alt="Voxeloc LOGO" src="https://raw.githubusercontent.com/HumanNeuronLab/voxeloc/main/assets/voxeloc_logoBG.png">
 
-Click the links below for tutorials:
+### <div align="center">Welcome to the VOX·E·LOC wiki</div>
+<br />
+Click the links below for tutorials on how to use Voxeloc's GUI in Matlab:
+<br /><br />
 
 <a href="https://github.com/HumanNeuronLab/voxeloc/wiki/1.-Getting-started"><img alt="Static Badge" src="https://img.shields.io/badge/1-Getting%20Started-%2300CAFC?style=for-the-badge" height="30"></a>
 
