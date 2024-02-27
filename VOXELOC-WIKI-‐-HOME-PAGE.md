@@ -1,4 +1,4 @@
-Welcome to the VOX·E·LOC wiki!
+## Welcome to the VOX·E·LOC wiki!
 
 Here you will find tutorials to learn how to use Voxeloc's GUI in Matlab.
 
