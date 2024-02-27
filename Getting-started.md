@@ -1,4 +1,4 @@
-This getting started guide assumes little to no programming skills.
+This guide assumes little to no programming skills.
 
 To get started with Voxeloc, open Matlab and in the "Command Window", enter the following set of commands.
 
@@ -26,3 +26,9 @@ cd ./voxeloc
 ```Matlab
 voxeloc
 ```
+
+<br />
+
+Click the link below for the next steps:
+
+<a href="https://github.com/HumanNeuronLab/voxeloc/wiki/Getting-started"><img alt="Static Badge" src="https://img.shields.io/badge/2-Start%20A%20New%20Project-%231C87FD?style=for-the-badge" height="30"></a>
