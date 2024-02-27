@@ -1,4 +1,4 @@
-## <img alt="Voxeloc LOGO" src="https://raw.githubusercontent.com/HumanNeuronLab/voxeloc/main/assets/voxeloc_logoBG.png">
+## <img alt="Voxeloc LOGO" src="https://raw.githubusercontent.com/HumanNeuronLab/voxeloc/main/assets/voxeloc_logoBG_wiki.png">
 
 <br />
 Click the links below for tutorials on how to use Voxeloc's GUI in Matlab:
