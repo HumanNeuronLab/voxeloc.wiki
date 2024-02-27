@@ -6,27 +6,20 @@ To get started with Voxeloc, open Matlab and in the "Command Window", enter the 
 ```Matlab
 cd /My/Working/Directory
 ```
+<hr>
 
 * Download Voxeloc using this command\
 _Note: git must be installed on your computer for this system command to work._
 ```Matlab
 !git clone https://github.com/HumanNeuronLab/voxeloc.git
 ```
-
-***
-
-<br />
-
-***
-
 <hr>
-
----
 
 * Enter this command to navigate into the Voxeloc folder
 ```Matlab
 cd ./voxeloc
 ```
+<hr>
 
 * You may now run Voxeloc (its directory will automatically be added to your paths)
 ```Matlab
