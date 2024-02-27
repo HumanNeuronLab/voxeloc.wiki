@@ -14,8 +14,9 @@ _Note: git must be installed on your computer for this system command to work._
 ```
 <br />
 ***
----
+
 <hr>
+---
 
 * Enter this command to navigate into the Voxeloc folder
 ```Matlab
